@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flickr</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.css" integrity="sha512-5A8nwdMOWrSz20fDsjczgUidUBR8liPYU+WymTZP1lmY9G6Oc7HlZv156XqnsgNUzTyMefFTcsFH/tnJE/+xBg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+</head>
+<style>
+  body{
+      height: 100%;
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+  }
+
+  .bg-image{
+      background-image: url("./FInd your inspiration. _ Flickr/imgi_2_A_Time_of_Change_Rachel_Brokaw.jpg");
+      background-image: url("./FInd your inspiration. _ Flickr/imgi_3_benito_druck.jpg");
+      width: 50%;
+      height: 50%;
+      background-size: cover;
+      background-position: center center;
+      position: fixed;
+      top: 0;
+      z-index: -1;
+  }
+
+  #body-text{
+    position: fixed; 
+    z-index: 4;
+    text-align: center; 
+    top: 35%; 
+    left: 0; 
+    right: 0;
+  }
+
+  #nav{
+    position: fixed; 
+    z-index: 3; 
+    top: 0;
+    left: 0; 
+    right: 0; 
+    background-color: rgba(39, 39, 39, 0.7);
+  }
+
+  .buttom-nav{
+      
+      display: flex; 
+      justify-content: space-evenly;
+      padding: 15px 60px;
+      background-color: black;
+    }
+    
+    .buttom-nav a{
+      text-decoration: none;
+      color: rgba(228, 228, 228, 0.7);
+      font-size: 15px;
+      font-weight: lighter;
+    }
+
+    @media screen and (max-width: 480px) {
+      .bg-image{
+          background-image: url("./FInd your inspiration. _ Flickr/imgi_2_A_Time_of_Change_Rachel_Brokaw.jpg");
+          width: 100%;
+          height: 100%;
+          background-size: cover;
+          background-position: center center;
+        }   
+    }
+</style>
+
+<body>
+    <nav class="navbar pt-3 pb-3" id="nav">
+        <div class="container-fluid">
+          <img src="./FInd your inspiration. _ Flickr/imgi_1_flickr_logo_dots.7670d27a.svg" alt="" width="100px">
+          
+          <form class="d-flex" role="search">
+            <input class="form-control me-5" type="search" placeholder="Photos, people or group" aria-label="Search" style="width: 700px; background-color: rgba(228, 228, 228, 0.7); border: none;"/>
+            <a href="signin.html" style="text-decoration: none; color: white; margin-right: 50px; margin-top: 5px;">Login</a>
+            <button class="btn" type="submit" style="color: black; background-color: #ccc; width: 100px;"><a href="signup.html" style="text-decoration: none; font-weight: bold; color: black;">Sign-up</a></button>
+          </form>
+        </div>
+  </nav>
+
+  <div class="text-light" id="body-text">
+          <h1 style="font-size: 60px;"> Find your inspiration </h1>
+          <p class="fs-4 lh-normal">Join the Flickr community, home to tens of billions of <br> photos and 2 million groups.</p>
+          <button class="mt-4 p-3 fw-bolder fs-4 border border-0 border-radius-10 rounded-3">Start for free</button>
+  </div>
+
+      <div id="carouselExampleSlidesOnly" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-inner">
+
+            <div class="carousel-item active" >
+              <img src="./FInd your inspiration. _ Flickr/imgi_2_A_Time_of_Change_Rachel_Brokaw.jpg" class="d-block w-100" alt="..." id="bg-image" >
+            </div>
+
+            <div class="carousel-item">
+              <img src="./FInd your inspiration. _ Flickr/imgi_3_benito_druck.jpg" class="d-block w-100" alt="...">
+            </div>
+
+            <div class="carousel-item">
+              <img src="./FInd your inspiration. _ Flickr/imgi_4_Catwalk_am_Bahnhof_Zurich_Oerlikon_Peter_Arn.jpg" class="d-block w-100" alt="..." >
+            </div>
+
+            <div class="carousel-item">
+              <img src="./FInd your inspiration. _ Flickr/imgi_5_Cool_Power_commended-LPOTY_UK_Steve_Cole.jpg" class="d-block w-100" alt="..." >
+            </div>
+
+            <div class="carousel-item">
+              <img src="./FInd your inspiration. _ Flickr/imgi_6_Dawn_of_Another_Day_Sky_Matthews.jpg" class="d-block w-100" alt="..." >
+            </div>
+
+            <div class="carousel-item">
+              <img src="./FInd your inspiration. _ Flickr/imgi_7_Desert_Beauty_Christoph_Fischer (1).jpg" class="d-block w-100" alt="..." >
+            </div>
+
+            <div class="carousel-item">
+              <img src="./FInd your inspiration. _ Flickr/imgi_8_If_Only_We_Could_Turn_Back_Time_Anna_Kwa.jpg" class="d-block w-100" alt="..." >
+            </div>
+
+            <div class="carousel-item">
+              <img src="./FInd your inspiration. _ Flickr/imgi_9_Europes_best_View_Fabian_Fortmann.jpg" class="d-block w-100" alt="..." >
+            </div>
+
+            <div class="carousel-item">
+              <img src="./FInd your inspiration. _ Flickr/imgi_10_Fantasy_Island_Daniel_Cheong.jpg" class="d-block w-100" alt="...">
+            </div>
+
+            <div class="carousel-item">
+              <img src="./FInd your inspiration. _ Flickr/imgi_11_Frosch_Bokeh_2_Axel_F.jpg" class="d-block w-100" alt="..." >
+            </div>
+
+            <div class="carousel-item">
+              <img src="./FInd your inspiration. _ Flickr/imgi_12_Happy_Birthday_Adam_Iwona_Podlasinska.jpg" class="d-block w-100" alt="..." >
+            </div>
+        </div>
+
+        
+
+        <div class="buttom-nav">
+          <a href="#">About</a>
+          <a href="#">Jobs</a>
+          <a href="#">Blog</a>
+          <a href="#">Advertise</a>
+          <a href="#">Developers</a>
+          <a href="#">Guidelines</a>
+          <a href="#">Help</a>
+          <a href="#">Help-forums</a>
+          <a href="#">Privacy</a>
+          <a href="#">Terms</a>
+          <a href="#">Cookies</a>
+          <a href="#">English</a>
+          <a href="#">SmugMug+Flickr</a>
+          <div>
+            <i class="fa-brands fa-facebook" style="color: #f1f1f1;"></i>
+            <i class="fa-brands fa-square-twitter" style="color: #f1f1f1;"></i>
+            <i class="fa-brands fa-instagram" style="color: #f1f1f1;"></i>
+          </div>
+        </div>
+    </div>
+
+
+
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>
